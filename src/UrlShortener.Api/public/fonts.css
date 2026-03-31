@@ -1,0 +1,28 @@
+/* 
+  UrlShortener Management Portal - Typography Assets (Mock)
+  Organization: The Internal Shortener Foundation
+  
+  This file serves as a placeholder for font definitions to be implemented in Story 4.1.
+*/
+
+:root {
+  /* Primary Sans-Serif Font: Inter */
+  --font-family-interface: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Primary Monospace Font: JetBrains Mono */
+  --font-family-code: 'JetBrains Mono', monospace;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: local('Inter');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: local('JetBrains Mono');
+  font-weight: 400;
+  font-style: normal;
+}

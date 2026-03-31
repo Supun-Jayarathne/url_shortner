@@ -1,0 +1,72 @@
+# generated: 2026-03-30T17:43:30Z
+# last_updated: 2026-03-30T17:50:00Z
+# project: url_shortner
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: {project-root}/_bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - SM typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2026-03-30T17:43:30Z
+last_updated: 2026-03-30T17:50:00Z
+project: url_shortner
+project_key: NOKEY
+tracking_system: file-system
+story_location: {project-root}/_bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: in-progress
+  1-1-sharded-infrastructure-setup: done
+  1-2-dotnet-8-minimal-api-bootstrap-structure: done
+  1-3-sharded-database-connectivity-ef-core-citus: ready-for-dev
+  epic-1-retrospective: optional
+  epic-2: backlog
+  2-1-entra-id-oidc-authentication-integration: backlog
+  2-2-department-based-rbac-enforcement: backlog
+  2-3-security-auditor-read-only-role: backlog
+  epic-2-retrospective: optional
+  epic-3: backlog
+  3-1-stateless-redirection-logic-minimal-api: backlog
+  3-2-hybridcache-orchestration-l1-l2: backlog
+  3-3-silent-metadata-capture-click-stream: backlog
+  3-4-internal-link-error-trusted-gateway: backlog
+  epic-3-retrospective: optional
+  epic-4: backlog
+  4-1-the-fortify-input-bar-creation: backlog
+  4-2-high-density-registry-grid-shadcn-ui: backlog
+  4-3-mandatory-expiration-status-badging: backlog
+  4-4-bulk-manifest-upload-csv: backlog
+  epic-4-retrospective: optional
+  epic-5: backlog
+  5-1-the-security-kill-switch-revocation: backlog
+  5-2-role-scoped-command-palette-audit-navigation: backlog
+  5-3-immutable-audit-stream-iso-27001-compliance: backlog
+  5-4-the-spike-observer-real-time-telemetry: backlog
+  epic-5-retrospective: optional

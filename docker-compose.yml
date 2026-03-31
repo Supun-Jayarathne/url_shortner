@@ -1,0 +1,67 @@
+services:
+  db-master:
+    container_name: url_shortener_db_master
+    image: citusdata/citus:latest
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: url_shortener
+      PGDATA: /var/lib/postgresql/data/pgdata
+    networks:
+      - url-shortener-net
+    volumes:
+      - pgdata_master:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d url_shortener"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  db-worker-1:
+    container_name: url_shortener_db_worker_1
+    image: citusdata/citus:latest
+    depends_on:
+      db-master:
+        condition: service_healthy
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: url_shortener
+      CITUS_MASTER_HOST: db-master
+      PGDATA: /var/lib/postgresql/data/pgdata
+    networks:
+      - url-shortener-net
+    volumes:
+      - pgdata_worker_1:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d url_shortener"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    container_name: url_shortener_redis
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    networks:
+      - url-shortener-net
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+networks:
+  url-shortener-net:
+    name: url_shortener_net
+    driver: bridge
+
+volumes:
+  pgdata_master:
+  pgdata_worker_1:
+  redis_data:

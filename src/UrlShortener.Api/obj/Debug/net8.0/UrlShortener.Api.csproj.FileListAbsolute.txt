@@ -1,0 +1,8 @@
+C:\Exercise\url_shortner\src\UrlShortener.Api\obj\Debug\net8.0\UrlShortener.Api.csproj.AssemblyReference.cache
+C:\Exercise\url_shortner\src\UrlShortener.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Exercise\url_shortner\src\UrlShortener.Api\obj\Debug\net8.0\UrlShortener.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Exercise\url_shortner\src\UrlShortener.Api\obj\Debug\net8.0\UrlShortener.Api.AssemblyInfoInputs.cache
+C:\Exercise\url_shortner\src\UrlShortener.Api\obj\Debug\net8.0\UrlShortener.Api.AssemblyInfo.cs
+C:\Exercise\url_shortner\src\UrlShortener.Api\obj\Debug\net8.0\UrlShortener.Api.csproj.CoreCompileInputs.cache
+C:\Exercise\url_shortner\src\UrlShortener.Api\obj\Debug\net8.0\UrlShortener.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Exercise\url_shortner\src\UrlShortener.Api\obj\Debug\net8.0\UrlShortener.Api.MvcApplicationPartsAssemblyInfo.cache
